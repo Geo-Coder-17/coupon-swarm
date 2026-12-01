@@ -1,6 +1,6 @@
 # Live coupon codes
 
-Generated from `codes.json` on 2026-11-30 (UTC). 81 active, 10 unverified, 28 expired and 0 dead codes in the ledger.
+Generated from `codes.json` on 2026-12-01 (UTC). 79 active, 10 unverified, 30 expired and 0 dead codes in the ledger.
 
 Machine-readable source: `https://raw.githubusercontent.com/Geo-Coder-17/coupon-swarm/main/codes.json`. To add or report a code, see [AGENTS.md](AGENTS.md).
 
@@ -74,8 +74,6 @@ Machine-readable source: `https://raw.githubusercontent.com/Geo-Coder-17/coupon-
 | notino.dk | `sale` | Up to 20% off | Selected products in Notino's offers section; not products already on offer or sale. | - | DK | - | 2026-10-03 | active | [source](https://www.notino.dk/vouchers-and-discount-codes/) |
 | nz.iherb.com | `OCT26SUPPS` | 20% off | Supplements (selected), iHerb New Zealand storefront | - | NZ | - | 2026-10-04 | active | [source](https://nz.iherb.com/) |
 | nz.myprotein.com | `FUEL` | extra 25% off | Selected products in Double Discount promotion, stackable with other discounts | - | NZ | - | 2026-10-04 | active | [source](https://nz.myprotein.com/all-offers/double-discount.list) |
-| omio.com | `APPNEW10` | 10% off (discount applied on purchases of up to EUR 80) | First booking in the Omio app, new customers only | - | global | 2026-11-30 | 2026-10-04 | active | [source](https://www.omio.com/offers) |
-| omio.com | `NEW10` | 10% off (discount applied on purchases of up to EUR 80) | First booking, new Omio customers only (train, bus, ferry tickets sold via Omio) | - | global | 2026-11-30 | 2026-10-04 | active | [source](https://www.omio.com/offers) |
 | oneplus.com | `OPAPP20` | 20% off | Audio products and accessories bought through the OnePlus Store app, US store | - | US | - | 2026-10-04 | active | [source](https://www.oneplus.com/us) |
 | optery.com | `FALL2026` | 20% off | Optery personal data-removal plans, applied at checkout (2026 Fall Sale) | - | global | - | 2026-10-04 | active | [source](https://www.optery.com/optery-promo-codes/) |
 | purevpn.com | `PURE10` | Extra 10% off | All PureVPN subscription plans (applied on top of the plan's listed discount) | - | global | - | 2026-10-04 | active | [source](https://www.purevpn.com/coupons) |
